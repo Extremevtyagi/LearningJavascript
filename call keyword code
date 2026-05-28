@@ -1,0 +1,16 @@
+function setUserName (username){
+
+    this.username = username
+    let calculation = 28**5
+    console.log(`checking usernames from ${calculation} usernames`)
+}
+ function createUser(username, email, password){
+    setUserName.call(this,username)
+    this.email = email
+    this.password = password
+ }
+
+
+
+ const freeUser = new createUser("great", "D@yahoo.com", "123vd")
+ console.log(freeUser)
